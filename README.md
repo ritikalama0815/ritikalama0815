@@ -63,13 +63,6 @@ full-stack sde | ai/ml research | online hackathons @ devpost
 
 </p>
 
-<h3 align="center">
-  top languages
-</h3>
-
-![Top language](https://stats.pphat.top/languages?username=ritikalama0815)
-<br/>
-
 ## Connect with Me
 <p align="center">
   <a href="ritikalama.com"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>
