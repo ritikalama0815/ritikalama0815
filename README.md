@@ -63,9 +63,9 @@ full-stack sde | ai/ml research | online hackathons @ devpost
 
 </p>
 
-<p align="center">
+<h3 align="center">
   top languages
-</p>
+</h3>
 
 ![Top language](https://stats.pphat.top/languages?username=ritikalama0815)
 <br/>
