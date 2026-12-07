@@ -64,9 +64,7 @@ full-stack sde | ai/ml research | online hackathons @ devpost
 </p>
 
 <p align="center">
-  <a href="https://github.com/ritikalama0815">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ritikalama0815&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
-  </a>
+  top languages
 </p>
 
 ![Top language](https://stats.pphat.top/languages?username=ritikalama0815)
