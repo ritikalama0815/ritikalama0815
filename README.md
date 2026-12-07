@@ -14,19 +14,6 @@ currently working.
 ### interest areas
 full-stack sde | ai/ml research | online hackathons @ devpost
 
-
-### GitHub Stats
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ritikalama0815&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=ritikalama0815&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Ritika Lama's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=ritikalama0815&theme=tokyonight&radius=10" alt="ritikalama0815's Activity Graph" />
-</p>
-
-
 ### Tech Stack
 
 <h3 align="center">Programming Languages</h3>
@@ -87,8 +74,6 @@ full-stack sde | ai/ml research | online hackathons @ devpost
 
 ## Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/ritikalama0815"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Ritika Lama's LinkedIn"/></a>&nbsp;
-  <a href="mailto:ritikatheeng2002@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Ritika Lama's Email"/></a>&nbsp;
   <a href="ritikalama.com"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>
 </p>
 
