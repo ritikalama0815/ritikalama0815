@@ -29,11 +29,7 @@ full-stack sde | ai/ml research | online hackathons @ devpost
 
 <h3 align="center">Backend</h3>
 <p align="center">
-  <ul>
-    <li>Node.js</li>
-    <li>Express.js</li>
-    <li>Flask</li>
-  </ul>
+  nodejs | expressjs | flask
 </p>
 
 <h3 align="center">Database</h3>
